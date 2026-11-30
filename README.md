@@ -7,9 +7,7 @@ This repository contains the implementation and experiments accompanying our pap
 
 ## 1. Abstract
 
-Shortcut learning occurs when models rely on spurious correlations rather than task-relevant features. Identifying such shortcuts in natural language is particularly challenging, as they may involve complex multi-token lexical patterns.
-
-We propose a pipeline combining gradient-based saliency, frequent pattern mining, and representation-space analysis to identify single- and multi-token shortcuts. Experiments with BERT and GPT-2 on IMDB and BeerAdvocate recover previously documented shortcuts and reveal distinctive semantic neighborhood changes during fine-tuning.
+Shortcut learning occurs when models rely on spurious correlations rather than task-relevant features. Identifying such shortcuts in natural language is particularly challenging, as they may involve complex multi-world lexical patterns. We propose a pipeline combining gradient-based saliency, frequent pattern mining, and representation-space analysis to identify single- and multi-token shortcuts. We evaluate BERT and GPT-2 on IMDB and BeerAdvocate, and recover previously documented shortcuts, including multi-token expressions. A Matched-anchor analysis further reveals pronounced post fine-tuning neighborhood reorganization of shortcut-associated expressions. These findings demonstrate representational neighborhood shifts and can be used as a signal for identifying lexical shortcuts in language models.
 
 ---
 
@@ -17,7 +15,7 @@ We propose a pipeline combining gradient-based saliency, frequent pattern mining
 
 Our approach combines three complementary methods for identifying lexical shortcuts in language models:
 
-- **Gradient-Based Saliency:** Identification of influential tokens using Grad-L2 saliency and aggregated input salience (S1).
+- **Gradient-Based Saliency:** Identification of influential tokens using Grad-L2 saliency and aggregated input salience.
 - **Frequent Pattern Mining:** Identification of recurring salient token combinations using FP-Growth.
 - **Representation-Space Analysis:** Investigation of semantic neighborhood changes between pre-trained and fine-tuned models using matched-anchor analysis.
 
