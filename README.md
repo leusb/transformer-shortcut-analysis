@@ -24,7 +24,7 @@ Our approach combines three complementary methods for identifying lexical shortc
 <p align="center">
   <img src="figures/imdb_beer_euclidean_v2.png" width="95%">
   <br>
-  <em>Figure 2: Mean absolute Euclidean neighborhood-distance shifts of shortcut-associated and other mined patterns across transformer layers for IMDB and BeerAdvocate.</em>
+  <em>Figure 1: Mean absolute Euclidean neighborhood-distance shifts of shortcut-associated and other mined patterns across transformer layers for IMDB and BeerAdvocate.</em>
 </p>
 
 ---
@@ -66,7 +66,7 @@ An exploratory investigation of BERT's embedding layer before and after fine-tun
 <p align="center">
   <img src="figures/embedding_shift_v2.png" width="65%">
   <br>
-  <em>Figure 1: Task-specific embedding shifts of numerical and lexical tokens during fine-tuning on IMDB.</em>
+  <em>Figure 2: Task-specific embedding shifts of numerical and lexical tokens during fine-tuning on IMDB.</em>
 </p>
 
 
